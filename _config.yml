@@ -1,10 +1,10 @@
-# VICpath group blog
+# vicpath group blog
 include: ["_pages"]
 permalink: pretty
 
-title: VICpath
+title: vicpath
 description: >-
-  Research notes, paper announcements and methods write-ups from the VICpath group.
+  Research notes, paper announcements and methods write-ups from the vicpath group.
 tagline: Clinical decisions made quickly and well informed.
 
 # Canonical URL of the published site (used for absolute links, e.g. the RSS feed).
@@ -34,7 +34,7 @@ defaults:
       type: posts
     values:
       layout: post
-      author: VICpath
+      author: vicpath
   - scope:
       path: ""
       type: pages
