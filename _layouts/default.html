@@ -8,14 +8,14 @@
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   <script>
     (function () {
-      var t = localStorage.getItem('vicip-theme');
+      var t = localStorage.getItem('vicpath-theme');
       if (t) document.documentElement.setAttribute('data-theme', t);
     })();
     function toggleTheme() {
       var h = document.documentElement;
       var next = h.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
       h.setAttribute('data-theme', next);
-      localStorage.setItem('vicip-theme', next);
+      localStorage.setItem('vicpath-theme', next);
     }
   </script>
 </head>
@@ -24,13 +24,13 @@
 <header class="site-header">
   <div class="site-header-inner">
     <a class="site-logo" href="{{ '/' | relative_url }}">
-      <img class="logo-img" src="{{ 'assets/img/logo.png' | relative_url }}" alt="viennaclips">
-      <span>viennaclips</span>
+      <img class="logo-img" src="{{ 'assets/img/logo.png' | relative_url }}" alt="VICpath">
+      <span>VICpath</span>
     </a>
     <nav class="site-nav">
       <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}class="active"{% endif %}>News</a>
       <a href="{{ '/tags/' | relative_url }}" {% if page.url == '/tags/' %}class="active"{% endif %}>Topics</a>
-      <a href="{{ '/about/' | relative_url }}" {% if page.url == '/about/' %}class="active"{% endif %}>Team</a>
+      <a href="{{ '/team/' | relative_url }}" {% if page.url == '/team/' %}class="active"{% endif %}>Team</a>
       <button id="theme-toggle" onclick="toggleTheme()" title="Toggle dark / light" aria-label="Toggle theme">◐</button>
     </nav>
   </div>
@@ -40,7 +40,7 @@
 
 <footer class="site-footer">
   <div class="site-footer-inner">
-    <span>© {{ site.time | date: '%Y' }} viennaclips · Built with Jekyll on GitHub Pages</span>
+    <span>© {{ site.time | date: '%Y' }} VICpath · Built with Jekyll on GitHub Pages</span>
     <span><a href="{{ '/feed.xml' | relative_url }}">RSS</a> · <a href="https://clinpath.short.gy/about">Contact</a></span>
   </div>
 </footer>

@@ -1,4 +1,4 @@
-/* VICIP — modern, minimal, dark-first design system */
+/* VICpath — modern, minimal, dark-first design system */
 
 :root {
   --bg: #0b0d10;
@@ -447,7 +447,7 @@ a.tagged-avatar:focus .avatar-initials {
   color: var(--text-faint);
 }
 
-/* ---------- page (about) ---------- */
+/* ---------- page (team) ---------- */
 
 .page-head {
   max-width: var(--maxw);

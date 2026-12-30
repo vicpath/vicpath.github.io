@@ -1,11 +1,14 @@
-# VICIP group blog
+# VICpath group blog
 include: ["_pages"]
 permalink: pretty
 
-title: viennaclips
+title: VICpath
 description: >-
-  Research notes, paper announcements and methods write-ups from the VICIP group.
+  Research notes, paper announcements and methods write-ups from the VICpath group.
 tagline: Clinical decisions made quickly and well informed.
+
+# Canonical URL of the published site (used for absolute links, e.g. the RSS feed).
+url: https://vicpath.github.io
 
 # Publish posts even if their timestamp is slightly ahead of the build
 # server's clock (GitHub Pages builds in UTC). Without this, a post dated
@@ -31,7 +34,7 @@ defaults:
       type: posts
     values:
       layout: post
-      author: vicip
+      author: VICpath
   - scope:
       path: ""
       type: pages

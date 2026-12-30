@@ -32,7 +32,7 @@ layout: default
       {% if post.tags contains t %}
       <article class="post-card">
         <div class="meta">
-          <span class="author">{{ post.author | default: 'VICIP' }}</span>
+          <span class="author">{{ post.author | default: 'VICpath' }}</span>
           <span>{{ post.date | date: '%d %b %Y' }}</span>
         </div>
         <h3><a class="post-link" href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>

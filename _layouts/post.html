@@ -4,17 +4,17 @@ layout: default
 
 <article class="article">
   <div class="meta">
-    {% assign a_key = page.author | default: 'VICIP' | slugify %}
+    {% assign a_key = page.author | default: 'VICpath' | slugify %}
     {% assign a = site.data.authors[a_key] %}
     <span class="author-chip">
-      <a href="{{ '/authors/' | relative_url }}#{{ a_key }}" title="{{ page.author | default: 'VICIP' }}">
+      <a href="{{ '/authors/' | relative_url }}#{{ a_key }}" title="{{ page.author | default: 'VICpath' }}">
         {% if a and a.photo %}
-        <img class="avatar-sm" src="{{ a.photo | relative_url }}" alt="{{ page.author | default: 'VICIP' }}">
+        <img class="avatar-sm" src="{{ a.photo | relative_url }}" alt="{{ page.author | default: 'VICpath' }}">
         {% else %}
-        <span class="avatar-sm avatar-initials">{{ page.author | default: 'VICIP' | slice: 0 }}{{ page.author | default: 'VICIP' | split: ' ' | last | slice: 0 }}</span>
+        <span class="avatar-sm avatar-initials">{{ page.author | default: 'VICpath' | slice: 0 }}{{ page.author | default: 'VICpath' | split: ' ' | last | slice: 0 }}</span>
         {% endif %}
       </a>
-      <a class="author-name" href="{{ '/authors/' | relative_url }}#{{ a_key }}">{{ page.author | default: 'VICIP' }}</a>
+      <a class="author-name" href="{{ '/authors/' | relative_url }}#{{ a_key }}">{{ page.author | default: 'VICpath' }}</a>
     </span>
     <span>{{ page.date | date: '%d %B %Y' }}</span>
     {% for tag in page.tags %}<span class="tag"><a href="{{ '/tags/' | relative_url }}#{{ tag | slugify }}">{{ tag }}</a></span>{% endfor %}
